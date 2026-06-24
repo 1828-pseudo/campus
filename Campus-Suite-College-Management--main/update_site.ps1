@@ -4,7 +4,7 @@ $fixedNav = @"
     <nav>
         <h1 class="logo">Campus Suite</h1>
         <ul id="sidemenu">
-            <li><a href="main.html">Home</a></li>
+            <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About Us</a></li>
             <li><a href="modules.html">Modules</a></li>
             <li><a href="contact.html">Contact Us</a></li>
@@ -26,7 +26,7 @@ foreach ($file in $htmlFiles) {
     $content = $content.Replace("ATTENDANCE.HTML", "ATTENDANCE.html")
     
     # 3. Fix IP links
-    $content = [regex]::Replace($content, 'http://127\.0\.0\.1:5501/yogesh/main\.html(#\w+)?', 'main.html')
+    $content = [regex]::Replace($content, 'http://127\.0\.0\.1:5501/yogesh/main\.html(#\w+)?', 'index.html')
     $content = [regex]::Replace($content, 'http://127\.0\.0\.1:5501/yogesh/([a-zA-Z0-9_\-\.]+)', '$1')
     
     # 4. In Modules section, link placeholder items to coming-soon.html

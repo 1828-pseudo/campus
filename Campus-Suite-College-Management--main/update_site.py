@@ -7,7 +7,7 @@ fixed_nav = """
     <nav>
         <h1 class="logo">Campus Suite</h1>
         <ul id="sidemenu">
-            <li><a href="main.html">Home</a></li>
+            <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About Us</a></li>
             <li><a href="modules.html">Modules</a></li>
             <li><a href="contact.html">Contact Us</a></li>
@@ -31,7 +31,7 @@ for file in html_files:
     content = content.replace('ATTENDANCE.HTML', 'ATTENDANCE.html')
     
     # 3. Fix hardcoded 127.0.0.1 links
-    content = re.sub(r'http://127\.0\.0\.1:5501/yogesh/main\.html(#\w+)?', 'main.html', content)
+    content = re.sub(r'http://127\.0\.0\.1:5501/yogesh/main\.html(#\w+)?', 'index.html', content)
     content = re.sub(r'http://127\.0\.0\.1:5501/yogesh/([a-zA-Z0-9_\-\.]+)', r'\1', content)
     
     # 4. In Modules section, link href="#" to coming-soon.html, but NOT the Assignment Test if it was #
